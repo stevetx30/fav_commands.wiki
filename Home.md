@@ -4,5 +4,5 @@ Welcome to the fav_commands wiki!
  scp -i aws_pem_file **path_to_file** the_user@ip_address:
 
 ## Docker
-### Delete all images with a force
+Delete all images with a force
 docker rmi -f $(docker images -q)
