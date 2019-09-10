@@ -8,4 +8,4 @@ Delete all images with a force
 `docker rmi -f $(docker images -q)`
 
 ## Wireshark
-tshark -i eth0 -f "tcp port 6000" -w -
+`tshark -i eth0 -f "tcp port 6000" -w -`
