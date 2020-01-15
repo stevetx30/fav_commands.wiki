@@ -6,6 +6,7 @@ Welcome to the fav_commands wiki!
 ## Docker
 Delete all images with a force
 `docker rmi -f $(docker images -q)`
+`sudo docker logs <conatiner id> -f`
 
 ## Wireshark
 `tshark -i eth0 -f "tcp port 6000" -w -`
