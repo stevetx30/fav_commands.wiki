@@ -1,5 +1,5 @@
 Welcome to the fav_commands wiki!
-\Users\\<username>\SimplicityStudio\v5_workspace\
+\Users/\<username>\SimplicityStudio\v5_workspace\
 ## Misc
  `scp -i aws_pem_file **path_to_file** the_user@ip_address:`
 
